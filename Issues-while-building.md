@@ -2,6 +2,9 @@
 
 OS - Ubuntu GNOME 14.04 LTS
 
+Image
+![](http://i64.tinypic.com/14e6n11.png)
+
 After doing npm install and then npm start it was showing the error as shown above. To avoid this error you must follow this instruction to update  `libstdc++` :
 
 `sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
