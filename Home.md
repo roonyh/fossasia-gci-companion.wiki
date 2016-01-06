@@ -69,3 +69,11 @@ Desktop application are standalone in nature but in case of website it depends o
 Still There is also one dis-advantage that in case of desktop application one has to go to specific place and then click on one specific button to update there application so that it runs smoothly. But in case Electron this hard-work has been made easy. Electron provides automatic updating due to which no one has to worry about when and how to update.  
 
 I guess now you are familiar with Electron framework and also that why we are making desktop application.
+
+Links for this content: 
+
+http://electron.atom.io/docs/latest/tutorial/quick-start/
+
+https://en.wikipedia.org/wiki/Electron_%28software_framework%29
+
+http://www.streetdirectory.com/travel_guide/114448/programming/desktop_applications_vs_web_applications.html
